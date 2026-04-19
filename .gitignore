@@ -1,0 +1,10 @@
+*.apk
+*.aab
+*.keystore
+*.jks
+android/app/build/
+android/build/
+node_modules/
+.expo/
+dist/
+build/
